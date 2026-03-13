@@ -1,50 +1,50 @@
 import React from 'react';
 import { MdSearch, MdLock, MdCloudUpload, MdGridView, MdViewList, MdDeleteForever, MdPictureAsPdf, MdImage, MdFolderZip, MdVpnKey, MdLockClock, MdNoEncryption, MdVisibility, MdSchedule, MdStorage, MdInfo, MdArrowForward } from 'react-icons/md';
 
-const Vault = () => {
-  const files = [
-    {
-      id: 1,
-      name: 'financial_audit_2023.pdf.enc',
-      size: '12.4 MB',
-      type: 'pdf',
-      hash: '4b28...e91f',
-      status: 'active',
-      icon: MdPictureAsPdf,
-      preview: 'https://lh3.googleusercontent.com/aida-public/AB6AXuD8nrV-bUlXgnq13Z36ATFpIpV4f_FYF3FC5ZP5j1BVaBwmZdnOT5uz91afSMQ_mB3F0Cs0Gyysdvjx07Bej-2iEis7ojCCJnIefAWocS60w6DLsPC9dOPQjC6nhY4ugfVlu7ZUGyWr_mta19gk3XfLzgb4mxGYBuqGJ11mE5LtFwtIM7lU1oUJr0cIdHjrJOp0TvQSjafIVPTilV_CPv6XtsgYKYRR0LxXCLDQPW3kmJMrh3_cpkH0NOhjz7Yh223RPjzOyBSOKs_p'
-    },
-    {
-      id: 2,
-      name: 'identity_proof_node_A.jpg.aes',
-      size: '4.8 MB',
-      type: 'image',
-      hash: 'f8a1...7cc3',
-      status: 'expired',
-      icon: MdImage,
-      preview: 'https://lh3.googleusercontent.com/aida-public/AB6AXuADpHpilqaPizb2MSoion-XAe8CS454sYRyMVrQ4U-S99FfBUN-STQsB4Ui80gs8cxwXle6tLbPVANoOnYpngxT496uySBwtWGbMiUA-w_VAwImdiYgXVg5IvQ1gNj4x-ZPqu0OwtZ8LwRsqHIMv73fNbb-SCvRjdKbnxQJCC9AiPnLdXoxLcH0zcNq3hI12Oq_rBZf5tX6nZyJx3PipIPtdBU-7U8RSoubDkBZHJTqNt5CsMQyeZxxzTF0Td2Jxi-1FE63U2HbXOhF'
-    },
-    {
-      id: 3,
-      name: 'project_alpha_archive.tar.gz',
-      size: '842.1 MB',
-      type: 'archive',
-      hash: 'z019...22bc',
-      status: 'active',
-      icon: MdFolderZip,
-      preview: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAY2pPhfu8PsOiwhgjU8FqyCmnFYccaa_ERSyyVv1Vf32ySi-zf3yB3kFeBbcqj6boLW3zprOXZiRzUW9UuwuaU0Gq9C-0-uEv7HV7PtJpszkgcTgtG062QnBW-Q4h56xUdDuB7D1pOi09CpUO2-zxMdVaO-X7IKEk2gDaEiyQVS5f3Q8od4N56NBkF7uEPCwGI3YnI8WHEAhrs4-2reunMmRAyd9CeO1zRsqgGivVBTPrnL0_VydGhuEyX8zAqjQbJDj-DPbvj7aw-'
-    },
-    {
-      id: 4,
-      name: 'private_node_secret.key',
-      size: '2 KB',
-      type: 'key',
-      hash: '99x2...dd01',
-      status: 'hardened',
-      icon: MdVpnKey,
-      preview: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCkyw5hPj3QEvxnYhm9CVH9Ef9NyBMw1tAWSe4d8wA_m85duOFIrl1DM6rITEWeEN21fhAAFS8oiMus5V2Q0KVPprM90OD71CIxyBgb1KcKIpPyfFMUDAQLo9YubN-SnOOjv3Rw1MHQ-f19m0D6gq23rHknnZGemHbN92uFYQXR4_wo4HDQjAVZ0p7Oa-TdRSVx6N_X48jo2ibYV4u8hCouF5fCcy9U0f_1r6KduDyAo2u-WCi12oSaUIkK-5xC1tJcCr0nDMDDciie'
-    }
-  ];
+const files = [
+  {
+    id: 1,
+    name: 'financial_audit_2023.pdf.enc',
+    size: '12.4 MB',
+    type: 'pdf',
+    hash: '4b28...e91f',
+    status: 'active',
+    icon: MdPictureAsPdf,
+    preview: 'https://lh3.googleusercontent.com/aida-public/AB6AXuD8nrV-bUlXgnq13Z36ATFpIpV4f_FYF3FC5ZP5j1BVaBwmZdnOT5uz91afSMQ_mB3F0Cs0Gyysdvjx07Bej-2iEis7ojCCJnIefAWocS60w6DLsPC9dOPQjC6nhY4ugfVlu7ZUGyWr_mta19gk3XfLzgb4mxGYBuqGJ11mE5LtFwtIM7lU1oUJr0cIdHjrJOp0TvQSjafIVPTilV_CPv6XtsgYKYRR0LxXCLDQPW3kmJMrh3_cpkH0NOhjz7Yh223RPjzOyBSOKs_p'
+  },
+  {
+    id: 2,
+    name: 'identity_proof_node_A.jpg.aes',
+    size: '4.8 MB',
+    type: 'image',
+    hash: 'f8a1...7cc3',
+    status: 'expired',
+    icon: MdImage,
+    preview: 'https://lh3.googleusercontent.com/aida-public/AB6AXuADpHpilqaPizb2MSoion-XAe8CS454sYRyMVrQ4U-S99FfBUN-STQsB4Ui80gs8cxwXle6tLbPVANoOnYpngxT496uySBwtWGbMiUA-w_VAwImdiYgXVg5IvQ1gNj4x-ZPqu0OwtZ8LwRsqHIMv73fNbb-SCvRjdKbnxQJCC9AiPnLdXoxLcH0zcNq3hI12Oq_rBZf5tX6nZyJx3PipIPtdBU-7U8RSoubDkBZHJTqNt5CsMQyeZxxzTF0Td2Jxi-1FE63U2HbXOhF'
+  },
+  {
+    id: 3,
+    name: 'project_alpha_archive.tar.gz',
+    size: '842.1 MB',
+    type: 'archive',
+    hash: 'z019...22bc',
+    status: 'active',
+    icon: MdFolderZip,
+    preview: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAY2pPhfu8PsOiwhgjU8FqyCmnFYccaa_ERSyyVv1Vf32ySi-zf3yB3kFeBbcqj6boLW3zprOXZiRzUW9UuwuaU0Gq9C-0-uEv7HV7PtJpszkgcTgtG062QnBW-Q4h56xUdDuB7D1pOi09CpUO2-zxMdVaO-X7IKEk2gDaEiyQVS5f3Q8od4N56NBkF7uEPCwGI3YnI8WHEAhrs4-2reunMmRAyd9CeO1zRsqgGivVBTPrnL0_VydGhuEyX8zAqjQbJDj-DPbvj7aw-'
+  },
+  {
+    id: 4,
+    name: 'private_node_secret.key',
+    size: '2 KB',
+    type: 'key',
+    hash: '99x2...dd01',
+    status: 'hardened',
+    icon: MdVpnKey,
+    preview: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCkyw5hPj3QEvxnYhm9CVH9Ef9NyBMw1tAWSe4d8wA_m85duOFIrl1DM6rITEWeEN21fhAAFS8oiMus5V2Q0KVPprM90OD71CIxyBgb1KcKIpPyfFMUDAQLo9YubN-SnOOjv3Rw1MHQ-f19m0D6gq23rHknnZGemHbN92uFYQXR4_wo4HDQjAVZ0p7Oa-TdRSVx6N_X48jo2ibYV4u8hCouF5fCcy9U0f_1r6KduDyAo2u-WCi12oSaUIkK-5xC1tJcCr0nDMDDciie'
+  }
+];
 
+const Vault = () => {
   return (
     <div className="flex-1 flex flex-col h-full overflow-hidden">
         {/* Top Header */}
