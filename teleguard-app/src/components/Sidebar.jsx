@@ -2,14 +2,15 @@ import React from 'react';
 import { NavLink } from 'react-router-dom';
 import { MdSecurity, MdFolder, MdDescription, MdPermMedia, MdKey, MdMoveToInbox, MdVpnLock } from 'react-icons/md';
 
+const navItems = [
+  { name: 'All Files', icon: MdFolder, path: '/vault' },
+  { name: 'Documents', icon: MdDescription, path: '/documents' },
+  { name: 'Media', icon: MdPermMedia, path: '/media' },
+  { name: 'Keys', icon: MdKey, path: '/keys' },
+  { name: 'Received', icon: MdMoveToInbox, path: '/received' },
+];
+
 const Sidebar = () => {
-  const navItems = [
-    { name: 'All Files', icon: MdFolder, path: '/vault' },
-    { name: 'Documents', icon: MdDescription, path: '/documents' },
-    { name: 'Media', icon: MdPermMedia, path: '/media' },
-    { name: 'Keys', icon: MdKey, path: '/keys' },
-    { name: 'Received', icon: MdMoveToInbox, path: '/received' },
-  ];
 
   return (
     <aside className="w-64 border-r border-vault-border bg-background-light dark:bg-background-dark/50 flex flex-col z-20 h-full">
