@@ -1,12 +1,15 @@
 import React from 'react';
 import { MdShield, MdVpnKey, MdArrowForward, MdLock } from 'react-icons/md';
 import { useNavigate } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext';
 
 const Login = () => {
   const navigate = useNavigate();
+  const { login } = useAuth();
 
   const handleLogin = () => {
-    // Mock login - just redirect to vault
+    // Mock login - set auth state and redirect to vault
+    login();
     navigate('/vault');
   };
 
